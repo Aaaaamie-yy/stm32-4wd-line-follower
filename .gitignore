@@ -1,0 +1,41 @@
+# Keil 编译输出
+Listings/
+Objects/
+*.lst
+*.map
+*.htm
+*.plg
+*.o
+*.obj
+*.axf
+*.bin
+*.hex
+*.crf
+*.d
+*.dep
+*.iex
+*.bak
+*.lnp
+*.sct
+*.tra
+*.tmp
+*.__i
+JLinkLog.txt
+
+# Keil 用户配置（窗口布局、断点、调试配置，机器相关）
+*.uvoptx
+*.uvguix.*
+*.scvd
+DebugConfig/
+*.dbgconf
+JLinkSettings.ini
+
+# 编辑器 / IDE
+.vscode/
+**/.claude/settings.local.json
+*.log
+*.lock
+
+# 系统文件
+Thumbs.db
+Desktop.ini

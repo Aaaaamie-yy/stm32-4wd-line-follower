@@ -1,0 +1,10 @@
+-DSTM32F10X_MD
+-DUSE_STDPERIPH_DRIVER
+-D__CC_ARM
+-D__arm__
+-I./start
+-I./Library
+-I./user
+-I./System
+-I./Hardware
+-ID:/MinGW/include
